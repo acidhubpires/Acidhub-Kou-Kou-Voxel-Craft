@@ -1,0 +1,8 @@
+{
+  "name": "Acidhub Kou Kou Voxel Craft",
+  "description": "A Minecraft-style 3D block building game featuring ACID Kou Kou, the cute anime-style 3D owl made of cubes!",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
